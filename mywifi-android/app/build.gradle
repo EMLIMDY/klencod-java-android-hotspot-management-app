@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace "com.mywifi.ly"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.mywifi.ly"
+        // Android 8.0+ (مطلوب لـ startLocalOnlyHotspot)
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs = ['src/main/java']
+            res.srcDirs = ['src/main/res']
+            assets.srcDirs = ['src/main/assets']
+        }
+    }
+}
+
+dependencies {
+    // مكتبة ZXing (توليد الباركود) موجودة في app/libs — لا تحتاج تحميل من الإنترنت
+    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
+}

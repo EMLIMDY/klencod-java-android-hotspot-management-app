@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">mywifi</string>
+    <string name="tagline">Share your phone\'s Wi-Fi in one tap</string>
+
+    <!-- Identify screen -->
+    <string name="scan_working">Identifying your phone…</string>
+    <string name="scan_done">Phone identified</string>
+    <string name="scan_sub_ok">Your phone can share a Wi-Fi hotspot.</string>
+    <string name="scan_sub_bad">This device has no Wi-Fi hardware, so a hotspot can\'t be created.</string>
+    <string name="chk_device">Device</string>
+    <string name="chk_android">Android version</string>
+    <string name="chk_id">Phone ID</string>
+    <string name="chk_wifi">Wi-Fi hardware</string>
+    <string name="chk_location">Location service</string>
+    <string name="chk_perm">Permissions</string>
+    <string name="val_supported">Supported</string>
+    <string name="val_unsupported">Not supported</string>
+    <string name="val_on">On</string>
+    <string name="val_off">Off</string>
+    <string name="val_granted">Granted</string>
+    <string name="val_will_ask">Asked on start</string>
+    <string name="btn_continue">Show hotspot option</string>
+    <string name="btn_unsupported">Not available</string>
+    <string name="android_fmt">Android %1$s (API %2$d)</string>
+
+    <!-- Home -->
+    <string name="chip_on">ON</string>
+    <string name="chip_off">OFF</string>
+    <string name="chip_starting">STARTING</string>
+    <string name="chip_error">ERROR</string>
+    <string name="phone_id_label">Phone ID</string>
+    <string name="copied">Copied</string>
+    <string name="hotspot_title">Hotspot</string>
+    <string name="hs_off">Off — tap the button to turn it on</string>
+    <string name="hs_starting">Starting the hotspot…</string>
+    <string name="hs_on">On — other devices can connect now</string>
+    <string name="net_name">Network name</string>
+    <string name="password">Password</string>
+    <string name="qr_hint">Tap to enlarge</string>
+    <string name="qr_title">Scan to connect</string>
+    <string name="qr_desc">Open the camera on the other device and point it at this code to join the network.</string>
+    <string name="qr_full">Device limit reached (%1$d/%2$d)</string>
+    <string name="close">Close</string>
+    <string name="devices_title">Connected devices</string>
+    <string name="devices_empty">No devices yet. Scan the QR code from another device.</string>
+    <string name="devices_searching">Searching for devices…</string>
+    <string name="devices_unavailable">Android restricts device discovery on this phone, so the list may stay empty.</string>
+    <string name="limit_title">Max devices</string>
+    <string name="limit_desc">Choose how many devices may connect.</string>
+    <string name="auto_enforce">Enforce the limit automatically</string>
+    <string name="auto_enforce_desc">Restarts the hotspot with a new password when the limit is exceeded.</string>
+    <string name="over_limit">%1$d devices connected — the limit is %2$d.</string>
+    <string name="over_limit_btn">Remove extra devices</string>
+    <string name="unknown_device">Device #%1$s</string>
+    <string name="rename_title">Rename device</string>
+    <string name="rename_hint">Device name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove_title">Remove device</string>
+    <string name="remove_msg">Android doesn\'t let regular apps disconnect a single device. To remove \"%1$s\", the hotspot will restart with a new password. Other devices will drop too and can rejoin by scanning the new QR code.</string>
+    <string name="restart_msg">The hotspot will restart with a new password. All devices will disconnect and can rejoin by scanning the new QR code.</string>
+    <string name="remove_btn">Remove</string>
+    <string name="restarted">Hotspot restarted with a new password</string>
+    <string name="note_local">The hotspot is local-only (no internet sharing). Android generates the network name and password automatically.</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_show">Show password</string>
+    <string name="cd_hide">Hide password</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_edit">Rename</string>
+    <string name="cd_delete">Remove device</string>
+    <string name="cd_plus">Increase</string>
+    <string name="cd_minus">Decrease</string>
+
+    <!-- Errors / permissions -->
+    <string name="err_title">Couldn\'t start the hotspot</string>
+    <string name="err_generic">Make sure Location is turned on, then try again.</string>
+    <string name="err_no_channel">No Wi-Fi channel is available right now.</string>
+    <string name="err_incompatible">Another hotspot or Wi-Fi mode is active. Turn off the system hotspot and try again.</string>
+    <string name="err_disallowed">Hotspot sharing is disabled on this device.</string>
+    <string name="err_permission">Permission denied. Allow it so the hotspot can start.</string>
+    <string name="err_no_wifi">This device has no Wi-Fi service.</string>
+    <string name="err_unknown">Unexpected error (%1$d).</string>
+    <string name="btn_retry">Try again</string>
+    <string name="btn_location_settings">Location settings</string>
+    <string name="btn_app_settings">App settings</string>
+    <string name="perm_title">Permission needed</string>
+    <string name="perm_msg">Android requires the Location / Nearby devices permission to start a Wi-Fi hotspot. mywifi never reads or stores your location.</string>
+    <string name="location_off_title">Turn on Location</string>
+    <string name="location_off_msg">Android needs Location services switched on in order to start a hotspot.</string>
+    <string name="open_settings">Open settings</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">Hotspot status</string>
+    <string name="notif_title">Hotspot is on</string>
+    <string name="notif_text">%1$s · %2$d connected</string>
+    <string name="notif_stop">Turn off</string>
+</resources>
